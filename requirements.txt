@@ -1,0 +1,13 @@
+cat > requirements.txt << 'EOF'
+tensorflow>=2.15.0
+tensorflow-recommenders
+pyspark
+pandas
+numpy
+scikit-learn
+fastapi
+uvicorn
+redis
+apache-airflow
+python-dotenv
+EOF

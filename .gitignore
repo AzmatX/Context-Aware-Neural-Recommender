@@ -1,0 +1,24 @@
+cat > .gitignore << 'EOF'
+# Datasets (H&M data is huge)
+data/
+*.csv
+*.parquet
+*.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+.venv
+
+# Models
+*.h5
+*.pb
+*.pkl
+*.keras
+
+# OS
+.DS_Store
+EOF
