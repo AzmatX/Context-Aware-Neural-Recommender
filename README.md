@@ -1,7 +1,7 @@
 # Context-Aware Neural Recommendation Engine (Deep Learning)
 
 ## 📌 Project Overview
-An end-to-end Deep Learning recommendation system for e-commerce (H&M Fashion Dataset). Moving beyond basic collaborative filtering, this system uses a **Two-Tower Neural Network** to leverage user metadata, sequential history, and item context to generate hyper-personalized recommendations.
+An end-to-end Deep Learning recommendation system for e-commerce ( H&M Fashion Dataset ). Moving beyond basic collaborative filtering, this system uses a **Two-Tower Neural Network** to leverage user metadata, sequential history, and item context to generate hyper-personalized recommendations.
 
 ## 🎯 Core Problem
 Deliver real-time, highly relevant product recommendations to users while handling cold-start scenarios (new users/items) at scale.
